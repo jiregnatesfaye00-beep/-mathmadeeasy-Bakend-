@@ -24,7 +24,7 @@ app.post('/api/solve', async (req, res) => {
     const prompt = `Solve this math problem step-by-step for a ${level} learner. Be clear, concise, and show the final answer:\n\n${problem}`;
 
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=${apiKey}`,
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
